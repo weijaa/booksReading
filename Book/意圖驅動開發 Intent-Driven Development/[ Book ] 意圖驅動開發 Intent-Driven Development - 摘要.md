@@ -1,6 +1,6 @@
 # 意圖驅動開發 Intent-Driven Development（摘要）
 
-> 原書 v0.2（2026-04-13），作者 Richard Stockley。完整內容見同資料夾的中文全文與 PDF。
+> 原書 v0.2（2026-04-13），作者 Richard Stockley。完整內容見同資料夾的 PDF。
 
 ---
 
